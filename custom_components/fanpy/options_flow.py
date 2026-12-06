@@ -1,5 +1,3 @@
-import voluptuous as vol
-
 from homeassistant import config_entries
 
 from .config_flow import _build_schemas

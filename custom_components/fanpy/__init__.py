@@ -174,7 +174,6 @@ async def _generate_scripts_yaml(hass: HomeAssistant, entry: ConfigEntry) -> Non
 
     await hass.async_add_executor_job(_write)
 
-    name = entry.data.get(CONF_NAME, entry.data.get(CONF_PREFIX, "ventilador"))
     _LOGGER.info("Fanpy: regenerated scripts.yaml for all entries")
 
 
